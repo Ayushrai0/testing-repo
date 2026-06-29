@@ -19,12 +19,4 @@ This module handles user authentication using JWT tokens.
 - JWT secret is stored in environment variables
 - Rate limiting applied: max 5 attempts per minute
 
-### Known Issues
-- No refresh token implementation yet
-- Session not invalidated on password change
-- Missing 2FA support
 
-### TODO
-- Add OAuth2 support
-- Implement refresh tokens
-- Add rate limiting per IP
