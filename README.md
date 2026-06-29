@@ -1,22 +1,43 @@
-﻿## Authentication Module
+﻿Create a professional GitHub Pull Request for all changes currently present in my working tree.
 
-This module handles user authentication using JWT tokens.
+Requirements:
 
-### Functions
+- Analyze all staged and unstaged changes.
+- Generate a concise and meaningful PR title.
+- Write a detailed PR description in Markdown.
 
-#### login(email, password)
-- Validates user credentials against database
-- Generates JWT token with 24h expiry
-- Returns user object with token
+The PR description should include:
 
-#### logout(userId)
-- Invalidates the JWT token
-- Clears session from Redis cache
-- Logs the logout event
+## Summary
+Briefly explain what this PR implements.
 
-### Security Concerns
-- Passwords are hashed using bcrypt with salt rounds of 10
-- JWT secret is stored in environment variables
-- Rate limiting applied: max 5 attempts per minute
+## Features Added
+List every new feature implemented.
 
+## Files Changed
+Summarize important file modifications.
+
+## Database Changes
+Mention any Prisma schema changes and migrations.
+
+## Background Jobs
+Mention Inngest changes.
+
+## GitHub Integration
+Mention webhook, PR review flow and GitHub comment functionality.
+
+## AI
+Mention Gemini/RAG integration.
+
+## Testing
+Provide manual testing steps.
+
+## Notes
+Mention any environment variables, migration commands or setup required.
+
+Keep the PR description clean, professional and suitable for GitHub.
+
+Do not modify any code.
+Do not create new files.
+Only generate the Pull Request title and description.
 
