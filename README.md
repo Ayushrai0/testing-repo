@@ -8,7 +8,6 @@ Requirements:
 
 The PR description should include:
 
-## Summary
 Briefly explain what this PR implements.
 
 ## Features Added
